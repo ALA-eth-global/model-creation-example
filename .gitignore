@@ -1,0 +1,14 @@
+# Ignore data and strategies directories
+data/
+strategies/
+
+# Except keep the directories themselves
+!data/.gitkeep
+!strategies/.gitkeep
+
+# Node modules
+node_modules/
+
+# Logs
+*.log
+

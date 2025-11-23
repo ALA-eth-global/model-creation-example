@@ -1,0 +1,23 @@
+{
+  "name": "ala-ml-agent",
+  "version": "1.0.0",
+  "description": "ML Agent for generating liquidity management strategies",
+  "main": "agent.js",
+  "scripts": {
+    "fetch": "node 1-fetchData.js",
+    "train": "node 2-generateStrategy.js",
+    "test": "node 3-testStrategy.js",
+    "visualize": "node 4-visualize.js",
+    "optimize": "node 5-optimizer.js",
+    "pipeline": "node fullPipeline.js",
+    "start": "node fullPipeline.js"
+  },
+  "keywords": ["uniswap", "defi", "ml", "strategy"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.6.2",
+    "adm-zip": "^0.5.10"
+  }
+}
+
